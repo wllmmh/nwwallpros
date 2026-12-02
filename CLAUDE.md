@@ -1,0 +1,1 @@
+/home/will/nwwallpros/AGENTS.md
